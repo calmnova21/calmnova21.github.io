@@ -1,0 +1,956 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料网绿帽社_情感关系爆料社区_匿名投稿与讨论</title>
+<meta name="description" content="黑料网绿帽社是面向情感关系的匿名爆料与讨论社区，提供投稿入口、板块导航、话题筛选与理性讨论规则，帮助你安全分享与围观真实经历。">
+<meta name="keywords" content="黑料网绿帽社,情感爆料社区,匿名投稿,话题讨论">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="黑料网绿帽社_情感关系爆料社区_匿名投稿与讨论">
+<meta property="og:description" content="黑料网绿帽社是面向情感关系的匿名爆料与讨论社区，提供投稿入口、板块导航、话题筛选与理性讨论规则。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑料网绿帽社",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "description": "面向情感关系的匿名爆料与讨论社区，提供投稿入口、板块导航、话题筛选与理性讨论规则。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黑料网绿帽社"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5d8c;
+  --brand-deep:#1f3f63;
+  --brand-soft:#e8f0f8;
+  --accent:#c8553d;
+  --accent-soft:#fbe9e4;
+  --ink:#1c232b;
+  --ink-2:#3d4a57;
+  --muted:#6b7a88;
+  --line:#d8e0e8;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,63,99,.08);
+  --max:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-deep);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.25rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:64px;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.site-nav ul{
+  display:flex;list-style:none;margin:0;padding:0;gap:.25rem;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.5rem .75rem;border-radius:10px;font-size:.95rem;
+  color:var(--ink-2);font-weight:600;
+}
+.site-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.site-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#1f3f63 0%,#2f5d8c 55%,#3f7aa8 100%);
+  color:#eaf2fa;padding:3.5rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;
+  background:radial-gradient(circle at 20% 0%,rgba(200,85,61,.35),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:2.35rem;line-height:1.3;margin:0 0 1rem;font-weight:800;letter-spacing:.5px;}
+.hero h1 span{color:#ffd6c9;}
+.hero p.lead{font-size:1.02rem;color:#d7e5f2;margin:0 0 1.5rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.2rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  text-align:center;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(200,85,61,.28);}
+.btn-primary:hover{background:#b0452f;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.5rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{min-width:88px;}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;font-weight:800;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#bcd3e6;}
+.hero-figure img{border-radius:var(--radius);box-shadow:0 18px 40px rgba(10,25,45,.35);}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:1.65rem;margin:0 0 .5rem;font-weight:800;color:var(--brand-deep);
+  display:inline-block;position:relative;padding-bottom:.45rem;
+}
+.section-head h2::after{
+  content:"";position:absolute;left:0;bottom:0;width:46px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+}
+.section-head p{margin:.4rem 0 0;color:var(--muted);max-width:52rem;}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,63,99,.14);border-color:#c3d4e6;}
+.card-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card h3{font-size:1.05rem;margin:0;color:var(--brand-deep);line-height:1.5;}
+.card p{margin:0;font-size:.93rem;color:var(--ink-2);}
+.card .thumb{aspect-ratio:16/9;object-fit:cover;width:100%;background:var(--brand-soft);}
+.tagline{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;font-size:.78rem;color:var(--muted);}
+.tag{
+  background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;
+  padding:.15rem .6rem;font-size:.75rem;font-weight:700;
+}
+.tag.hot{background:var(--accent-soft);color:#a13c27;}
+
+/* filter bar */
+.filter-bar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.5rem;
+}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{border-color:var(--brand);}
+.chip-group{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .9rem;font-size:.86rem;cursor:pointer;font-weight:600;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.no-result{
+  display:none;text-align:center;color:var(--muted);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.no-result.show{display:block;}
+
+/* post actions */
+.actions{
+  display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:auto;padding-top:.75rem;
+  border-top:1px dashed var(--line);
+}
+.act{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .75rem;font-size:.82rem;cursor:pointer;font-weight:600;
+  display:inline-flex;align-items:center;gap:.3rem;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px);}
+.act.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.act.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* board list */
+.board-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.board-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+}
+.board-item:hover{border-color:var(--brand);transform:translateY(-3px);}
+.board-item h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--brand-deep);}
+.board-item p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.board-item .meta{margin-top:.65rem;font-size:.78rem;color:var(--muted);}
+
+/* rules / steps */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--brand-soft);
+  display:block;line-height:1;margin-bottom:.4rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* quote / safety */
+.safety{
+  background:var(--brand-soft);border-radius:var(--radius);padding:1.6rem;
+  border-left:6px solid var(--brand);
+}
+.safety h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.15rem;}
+.safety ul{margin:0;padding-left:1.15rem;color:var(--ink-2);font-size:.95rem;}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.75rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .plus{color:var(--accent);font-weight:800;transition:transform .2s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* footer */
+.site-footer{
+  background:var(--brand-deep);color:#c9dcee;padding:2.8rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer p{font-size:.9rem;color:#aac6dd;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem;}
+.site-footer a{color:#c9dcee;font-size:.9rem;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#93b3cd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(31,63,99,.3);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--accent);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(28,35,43,.94);color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.88rem;z-index:99;opacity:0;visibility:hidden;transition:all .25s ease;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,25,38,.55);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin:0 0 .5rem;color:var(--brand-deep);font-size:1.2rem;}
+.modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem;}
+.modal label{display:block;font-size:.86rem;font-weight:700;color:var(--ink-2);margin:.6rem 0 .3rem;}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;background:#fbfdff;color:var(--ink);
+}
+.modal textarea{min-height:96px;resize:vertical;}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;background:none;border:none;font-size:1.3rem;
+  color:var(--muted);cursor:pointer;line-height:1;
+}
+.modal-close:hover{color:var(--accent);}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem;}
+
+/* testimonials */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;}
+.voice{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.voice p{margin:0 0 .8rem;font-size:.94rem;color:var(--ink-2);}
+.voice .who{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--muted);}
+.voice .who img{width:38px;height:38px;border-radius:50%;object-fit:cover;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero h1{font-size:2rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .board-list{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .voices{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:inline-block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(31,63,99,.12);
+    display:none;padding:.6rem 1.25rem 1rem;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;}
+  .site-nav a{padding:.65rem .75rem;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .hero h1{font-size:1.7rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .board-list{grid-template-columns:1fr;}
+  .timeline{grid-template-columns:1fr;}
+  .voices{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .section-head h2{font-size:1.4rem;}
+  .hero-stats{gap:1rem;}
+}
+@media (max-width:420px){
+  .hero h1{font-size:1.5rem;}
+  .btn{width:100%;justify-content:center;}
+  .hero-actions{gap:.5rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>黑料网绿帽社</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a class="active" href="#top">首页</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#boards">板块导航</a></li>
+        <li><a href="#publish">投稿指南</a></li>
+        <li><a href="#safety">安全守则</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>黑料网绿帽社：一个把<Span>情感爆料</Span>讲清楚的地方</h1>
+        <p class="lead">在黑料网绿帽社，匿名与理性是两条底线。这里有投稿前的自我检查清单、有分区明确的讨论板块，也有可以逐条核对的发言规则。我们更关心的是：你写完的那段经历，能不能被安全地保留、被冷静地讨论、被认真地回应。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="openSubmit">我要匿名投稿</button>
+          <a class="btn btn-ghost" href="#topics">浏览热门话题</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>24h</b><span>人工审核响应</span></div>
+          <div><b>6 大势</b><span>话题分区</span></div>
+          <div><b>匿名</b><span>默认脱敏展示</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0;">
+        <img src="https://picsum.photos/seed/blackliao-hero/960/680" alt="黑料网绿帽社投稿与讨论界面示意：桌面上的笔记本与记录纸条" width="960" height="680" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>正在被讨论的话题</h2>
+        <p>以下话题由社区成员匿名提供，已按主题归入分类。你可以用关键词搜索，也可以点分类标签快速筛选；点亮「有用」或「收藏」，状态会即时保存在当前页面。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索话题，例如：异地、合租、信任测试" aria-label="搜索话题">
+        <div class="chip-group" id="chipGroup" role="group" aria-label="话题分类筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="信任" type="button">信任</button>
+          <button class="chip" data-cat="异地" type="button">异地</button>
+          <button class="chip" data-cat="合租" type="button">合租</button>
+          <button class="chip" data-cat="社交" type="button">社交</button>
+          <button class="chip" data-cat="复盘" type="button">复盘</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="topicGrid">
+        <article class="card" data-cat="信任" data-text="异地恋信任测试边界感翻手机聊天记录">
+          <img class="thumb" src="https://picsum.photos/seed/bl-1/640/360" alt="异地恋情侣视频通话场景，对应信任与边界感话题" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">信任</span><span class="tag hot">热议</span><span>匿名投稿</span></div>
+            <h3>异地恋第三年：一次“信任测试”之后，我们重新约定了边界</h3>
+            <p>当事人用一份自制的“可疑清单”去核实伴侣的行程，结果发现真正出问题的是自己的不安。文中列出了三条后来被证明有效的约定方式。</p>
+            <div class="actions">
+              <button class="act like" type="button">👍 有用 <span class="num">86</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act share" type="button">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="异地" data-text="异地两地往返时间表情绪账本转账记录">
+          <img class="thumb" src="https://picsum.photos/seed/bl-2/640/360" alt="两座城市之间的列车与时间表，对应异地关系话题" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">异地</span><span>经验分享</span></div>
+            <h3>两地往返 41 次之后，我们把“情绪账本”做成了共享表格</h3>
+            <p>一对跨城伴侣把每次争执的起因、恢复时间、解决方式都记进同一张表，半年后回看，重复出现的矛盾点反而一目了然。</p>
+            <div class="actions">
+              <button class="act like" type="button">👍 有用 <span class="num">54</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act share" type="button">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="合租" data-text="合租室友边界公共区域水电分摊沟通">
+          <img class="thumb" src="https://picsum.photos/seed/bl-3/640/360" alt="合租公寓的公共客厅与共享日程板，对应合租边界话题" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">合租</span><span>边界讨论</span></div>
+            <h3>三人合租半年：一次关于公共区域的留言，让气氛彻底变了</h3>
+            <p>起因只是一张贴在冰箱上的便利贴，但写法决定了它是提醒还是指责。当事人把当时的三版措辞都贴了出来，供后来者对照。</p>
+            <div class="actions">
+              <button class="act like" type="button">👍 有用 <span class="num">39</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act share" type="button">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="社交" data-text="朋友圈共同好友聚会误读截图">
+          <img class="thumb" src="https://picsum.photos/seed/bl-4/640/360" alt="朋友聚会中的手机消息提示界面，对应社交误读话题" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">社交</span><span>案情复盘</span><span class="tag hot">新投稿</span></div>
+            <h3>共同好友的一条动态，被两个人读出了完全相反的结论</h3>
+            <p>同一条动态，一方看成“解释”，一方看成“挑衅”。当事人调出时间线还原了信息差，并给出如何避免“对号入座”的做法。</p>
+            <div class="actions">
+              <button class="act like" type="button">👍 有用 <span class="num">71</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act share" type="button">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="复盘" data-text="关系复盘时间线冲突记录结束方式">
+          <img class="thumb" src="https://picsum.photos/seed/bl-5/640/360" alt="手写的关系时间线与复盘笔记，对应复盘类话题" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">复盘</span><span>长文</span></div>
+            <h3>分开一百天后，我把这段关系拆成四段来写</h3>
+            <p>作者没有指责任何人，而是按“相识—加速—失衡—结束”四段重组了全部记忆，并列出六条自己后来遵守的提醒。</p>
+            <div class="actions">
+              <button class="act like" type="button">👍 有用 <span class="num">128</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act share" type="button">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="信任" data-text="密码共享告知同意隐私边界设置">
+          <img class="thumb" src="https://picsum.photos/seed/bl-6/640/360" alt="手机隐私设置界面，对应密码与告知同意话题" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">信任</span><span>规则探讨</span></div>
+            <h3>“要不要共享密码”这个问题的关键，其实不在密码本身</h3>
+            <p>帖子把问题拆成“是否告知、是否同意、是否可撤回”三层，认为讨论隐私边界时应先谈机制，而不是先谈态度。</p>
+            <div class="actions">
+              <button class="act like" type="button">👍 有用 <span class="num">63</span></button>
+              <button class="act save" type="button">🔖 收藏</button>
+              <button class="act share" type="button">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有匹配的话题。试着换一个更短的关键词，或点击「全部」查看所有分类。</p>
+    </div>
+  </section>
+
+  <!-- Boards -->
+  <section id="boards" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>板块导航：按你的目的进入</h2>
+        <p>黑料网绿帽社的内容并不是混在一个信息流里的。不同板块对应不同的写作目的和处理规则，选错板块往往是投稿被退回的最常见原因。</p>
+      </div>
+      <div class="board-list">
+        <div class="board-item">
+          <h3>经历实录</h3>
+          <p>适合时间线清晰、有具体节点的完整叙述。要求标注大致时间、关系阶段与信息来源。</p>
+          <div class="meta">建议字数 600—3000 字</div>
+        </div>
+        <div class="board-item">
+          <h3>求助与建议</h3>
+          <p>需要回应的问题优先放这里。发帖时请明确你希望得到的是判断、方法，还是情绪支持。</p>
+          <div class="meta">24 小时内优质回复汇总</div>
+        </div>
+        <div class="board-item">
+          <h3>规则与边界</h3>
+          <p>讨论隐私、告知同意、截图使用等机制问题，不针对具体个人，只谈可复用的做法。</p>
+          <div class="meta">欢迎对照条文讨论</div>
+        </div>
+        <div class="board-item">
+          <h3>冷静复盘</h3>
+          <p>事情已经告一段落的作者可选择此区，写作重点放在回看与总结，而非复述情绪。</p>
+          <div class="meta">支持匿名与脱敏</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publish guide -->
+  <section id="publish">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>投稿指南：四步写完一篇可发布的内容</h2>
+        <p>很多投稿并非缺乏内容，而是缺少结构。按下面四步自查一遍，通常可以显著减少审核往返，也能避免事后被质疑细节不可靠。</p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <h3>先做脱敏</h3>
+          <p>去掉真实姓名、门牌、车牌、工牌、聊天截图里的头像与昵称，保留事件结构与时间顺序即可。截图请遮挡边角与头像栏。</p>
+        </div>
+        <div class="step">
+          <h3>写清时间线</h3>
+          <p>用“某月、某周、某次”替代精确到分钟的表述，把关键转折单独成段。时间线越清楚，后续讨论越不容易跑偏。</p>
+        </div>
+        <div class="step">
+          <h3>区分事实与感受</h3>
+          <p>看到什么、听到什么、对方说了什么属于事实；你的推测、担心、愤怒属于感受。分开写，读者才不会把你的推测当成结论。</p>
+        </div>
+        <div class="step">
+          <h3>明确求助方向</h3>
+          <p>在结尾加一句“我希望得到什么”，例如需要判断谁的责任、需要沟通话术、还是只想被听见。这一句会决定评论区走向。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);font-size:.93rem;">需要补充的是，投稿并不等于公开审判。黑料网绿帽社不提供当事人身份核查，也不鼓励任何形式的人肉与线下追查；涉及法律争议的部分，建议先咨询专业人士再决定是否发布。</p>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>社区成员的反馈</h2>
+        <p>以下反馈来自长期参与讨论的成员，内容已做脱敏处理。</p>
+      </div>
+      <div class="voices">
+        <div class="voice">
+          <p>“我原来是直接贴聊天记录，被退回过两次。按脱敏清单处理以后一次通过，而且讨论质量明显提高，大家开始聊方法而不是猜八卦。”</p>
+          <div class="who">
+            <img src="https://picsum.photos/seed/av-1/120/120" alt="社区成员头像一" width="120" height="120" loading="lazy">
+            <span>匿名成员 A · 参与 8 个月</span>
+          </div>
+        </div>
+        <div class="voice">
+          <p>“最有用的是‘事实与感受分开写’这一条。写完我自己都发现问题没那么严重，最后没有发出去，但那次自查本身就很值。”</p>
+          <div class="who">
+            <img src="https://picsum.photos/seed/av-2/120/120" alt="社区成员头像二" width="120" height="120" loading="lazy">
+            <span>匿名成员 B · 参与 1 年</span>
+          </div>
+        </div>
+        <div class="voice">
+          <p>“我更喜欢规则与边界板块。里面讨论的是能重复验证的机制，不是谁对谁错，读完确实知道下一次该怎么提前约定。”</p>
+          <div class="who">
+            <img src="https://picsum.photos/seed/av-3/120/120" alt="社区成员头像三" width="120" height="120" loading="lazy">
+            <span>匿名成员 C · 参与 5 个月</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safety -->
+  <section id="safety">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>安全守则与讨论规范</h2>
+        <p>匿名是保护，不是免责。以下规范适用于黑料网绿帽社的全部板块，投稿与回复均需遵守。</p>
+      </div>
+      <div class="grid-2">
+        <div class="safety">
+          <h3>发布前请确认</h3>
+          <ul>
+            <li>不出现可识别到具体个人的姓名、住址、工作单位与联系方式；</li>
+            <li>涉及未成年人的内容一律不予发布；</li>
+            <li>不使用他人未授权的私密影像，不描述其细节；</li>
+            <li>引用第三方对话时注明来源与获取方式，不剪辑断章取义；</li>
+            <li>对不确定的信息明确标注“待核实”，不写成确定结论。</li>
+          </ul>
+        </div>
+        <div class="safety" style="border-left-color:var(--accent);background:var(--accent-soft);">
+          <h3>讨论中的三条提醒</h3>
+          <ul>
+            <li>可以质疑内容逻辑，不对人格进行攻击；</li>
+            <li>不替当事人做决定，不诱导私下跟踪或取证；</li>
+            <li>不在评论里补充他人隐私，即使你“只是听说的”；</li>
+            <li>遇到明显编造与引流内容，使用举报入口并附上依据；</li>
+            <li>如果你正处于强烈情绪中，先离开页面半小时再回来写。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>点击问题即可展开答案，再次点击收起。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">投稿一定是完全匿名的吗？<span class="plus">+</span></button>
+          <div class="faq-a">黑料网绿帽社对外展示的帖子不显示账号名与联系方式，投稿时填写的邮箱仅用于审核沟通。但发布者本人仍应对内容真实性负责，因此不建议上传可反查到自己的原始素材。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">审核一般需要多久，什么情况会被退回？<span class="plus">+</span></button>
+          <div class="faq-a">正常情况 24 小时内会有结果。常见退回原因包括：含可识别个人身份的信息、涉及未成年人、引用未授权私密影像、内容为纯情绪宣泄缺少基本时间线，以及明显为引流而编造的情节。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">我能不能指名道姓地写某个人？<span class="plus">+</span></button>
+          <div class="faq-a">不建议，也不被允许。请用“对方”“合伙人”“同住的室友”等泛指方式描述，避免影响无关第三方。把注意力放在事件与处理方式上，你的内容会更容易被认真回应。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">话题页上的点赞和收藏会保存吗？<span class="plus">+</span></button>
+          <div class="faq-a">点赞与收藏状态会即时反映在当前页面的按钮上，便于你确认操作结果。由于本页为静态展示，刷新后状态会重置，你可以通过复制链接的方式保留当前话题地址。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">发现不当内容该怎么处理？<span class="plus">+</span></button>
+          <div class="faq-a">请使用页面上方的举报入口，说明位置与理由；涉及人身安全的紧急情况，建议同时向当地相关部门反映。我们会在收到反馈后优先核查高风险内容。</div>
+        </div>
+      </div>
+      <div style="margin-top:1.5rem;display:flex;gap:.75rem;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="openSubmit2" type="button">前往投稿入口</button>
+        <button class="btn" id="openReport" type="button" style="background:#fff;border-color:var(--line);color:var(--brand-deep);">举报不当内容</button>
+        <button class="btn" id="copyUrl" type="button" style="background:#fff;border-color:var(--line);color:var(--brand-deep);">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>黑料网绿帽社</h4>
+        <p>面向情感关系的匿名投稿与讨论社区。我们提供清晰的讨论边界、可核对的投稿规范，以及尽量少的情绪噪音。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#topics">热门话题</a></li>
+          <li><a href="#boards">板块导航</a></li>
+          <li><a href="#publish">投稿指南</a></li>
+          <li><a href="#safety">安全守则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#publish">匿名投稿流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#safety">讨论规范</a></li>
+          <li><a href="#boards">板块说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关关键词</h4>
+        <ul>
+          <li><a href="#topics">情感爆料社区</a></li>
+          <li><a href="#topics">匿名投稿</a></li>
+          <li><a href="#topics">话题讨论</a></li>
+          <li><a href="#topics">关系复盘</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑料网绿帽社 · 内容与观点均由匿名用户提供，请自行判断。</span>
+      <span>更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" data-close type="button" aria-label="关闭">×</button>
+    <h3 id="submitTitle">匿名投稿入口</h3>
+    <p>填写基本信息即可提交至审核队列。请勿在内容中填写真实姓名、住址与联系方式。</p>
+    <label for="sCat">投稿板块</label>
+    <select id="sCat">
+      <option>经历实录</option>
+      <option>求助与建议</option>
+      <option>规则与边界</option>
+      <option>冷静复盘</option>
+    </select>
+    <label for="sTitle">标题</label>
+    <input id="sTitle" type="text" placeholder="例如：异地半年后，我们把约定写成了文字">
+    <label for="sContent">正文大意</label>
+    <textarea id="sContent" placeholder="按时间线写下发生了什么，以及你希望得到哪一类回应。"></textarea>
+    <div class="modal-actions">
+      <button class="btn" data-close type="button" style="background:#fff;border-color:var(--line);color:var(--brand-deep);">稍后再说</button>
+      <button class="btn btn-primary" id="submitSend" type="button">提交审核</button>
+    </div>
+  </div>
+</div>
+
+<!-- 举报弹窗 -->
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" data-close type="button" aria-label="关闭">×</button>
+    <h3 id="reportTitle">举报不当内容</h3>
+    <p>请简要说明被举报内容的位置与理由，我们会优先核查涉及隐私泄露与人身安全的部分。</p>
+    <label for="rType">举报类型</label>
+    <select id="rType">
+      <option>泄露他人隐私</option>
+      <option>编造与引流</option>
+      <option>人身攻击</option>
+      <option>其他不当内容</option>
+    </select>
+    <label for="rDetail">补充说明</label>
+    <textarea id="rDetail" placeholder="写明话题标题与具体问题，便于定位。"></textarea>
+    <div class="modal-actions">
+      <button class="btn" data-close type="button" style="background:#fff;border-color:var(--line);color:var(--brand-deep);">取消</button>
+      <button class="btn btn-primary" id="reportSend" type="button">提交举报</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选：搜索 + 分类标签 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var okCat = (activeCat === 'all') || (cat === activeCat);
+      var okKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    noResult.classList.toggle('show', shown === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if (btn.classList.contains('on')){
+        btn.classList.remove('on');
+        numEl.textContent = String(n - 1);
+      } else {
+        btn.classList.add('on');
+        numEl.textContent = String(n + 1);
+        showToast('已标记为「有用」');
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.innerHTML = '🔖 收藏';
+      } else {
+        btn.classList.add('saved');
+        btn.innerHTML = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var title = card ? card.querySelector('h3').textContent : '黑料网绿帽社';
+      var url = location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' ' + url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('当前环境不支持自动复制，请手动复制地址栏');
+        });
+      } else {
+        showToast('链接：' + url);
+      }
+    });
+  });
+
+  var copyUrl = document.getElementById('copyUrl');
+  if (copyUrl){
+    copyUrl.addEventListener('click', function(){
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          showToast('本页链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏');
+        });
+      } else {
+        showToast('本页地址：' + location.href);
+      }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(el){ el.classList.add('show'); }
+  function closeModal(el){ el.classList.remove('show'); }
+  function bindModal(id, openers){
+    var modal = document.getElementById(id);
+    openers.forEach(function(sel){
+      var el = document.querySelector(sel);
+      if (el) el.addEventListener('click', function(){ openModal(modal); });
+    });
+    modal.querySelectorAll('[data-close]').forEach(function(b){
+      b.addEventListener('click', function(){ closeModal(modal); });
+    });
+    modal.addEventListener('click', function(e){
+      if (e.target === modal) closeModal(modal);
+    });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape') closeModal(modal);
+    });
+  }
+  bindModal('submitModal', ['#openSubmit', '#openSubmit2']);
+  bindModal('reportModal', ['#openReport']);
+
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var t = document.getElementById('sTitle').value.trim();
+    var c = document.getElementById('sContent').value.trim();
+    if (!t || !c){
+      showToast('请先填写标题与正文大意');
+      return;
+    }
+    closeModal(document.getElementById('submitModal'));
+    showToast('投稿已进入审核队列，预计 24 小时内处理');
+    document.getElementById('sTitle').value = '';
+    document.getElementById('sContent').value = '';
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    closeModal(document.getElementById('reportModal'));
+    showToast('举报已提交，我们会尽快核查');
+    document.getElementById('rDetail').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if (sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+  </html>
